@@ -1,3 +1,14 @@
+> **CultureReset fork of [gmh5225/voyant](https://github.com/gmh5225/voyant).** Fact-Verified Travel AI Agent.
+>
+> - **Why it is here:** Saved as a reference while building NODE's agents, memory and tools.
+> - **Does anything run from it:** No.
+> - **Changes:** This copy's history does not share commits with upstream, so it is an imported copy rather than a synced fork.
+> - **License:** see upstream; this fork does not change it. For updates and issues, use [upstream](https://github.com/gmh5225/voyant).
+>
+> The upstream README follows unchanged.
+
+---
+
 # Voyant Travel Assistant
 
 Voyant is a travel assistant with one disciplined meta-agent instead of a committee in a trench coat.
