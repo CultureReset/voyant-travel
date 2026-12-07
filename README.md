@@ -1,11 +1,19 @@
-> **CultureReset fork of [gmh5225/voyant](https://github.com/gmh5225/voyant).** Fact-Verified Travel AI Agent.
->
-> - **Why it is here:** Saved as a reference while building NODE's agents, memory and tools.
-> - **Does anything run from it:** No.
-> - **Changes:** This copy's history does not share commits with upstream, so it is an imported copy rather than a synced fork.
-> - **License:** see upstream; this fork does not change it. For updates and issues, use [upstream](https://github.com/gmh5225/voyant).
->
-> The upstream README follows unchanged.
+## About this copy (CultureReset)
+
+This is CultureReset's fork of **[gmh5225/voyant](https://github.com/gmh5225/voyant)** (default branch `master`). Upstream describes itself as: Fact-Verified Travel AI Agent.
+
+- **Why it is here:** Saved as a reference while building NODE's agents, memory and tools.
+- **Does anything run from it:** No.
+- **Sync state:** This copy's history shares no commits with upstream's current `master`, so GitHub cannot compare them. It is an imported copy, not a synced fork. The only CultureReset commit is the README note listed below (checked 2026-12-07).
+- **License:** see upstream; this fork does not change it. For updates and issues, use [upstream](https://github.com/gmh5225/voyant).
+
+### Changes made in this fork
+
+| Commit | Date | What it does |
+|---|---|---|
+| `e9452ea` | 2026-11-11 | Added a short CultureReset note to the top of this README. This section replaces it. No code, config or other file was changed. |
+
+The upstream README follows unchanged.
 
 ---
 
